@@ -1410,6 +1410,23 @@
         "defense",
         "critResist"
       ]
+    },
+    "スピッキー（メイド）": {
+      "layer1": [
+        "attack",
+        "hp"
+      ],
+      "layer2": [
+        "attack",
+        "defense",
+        "critResist"
+      ],
+      "layer3": [
+        "attack",
+        "crit",
+        "defense",
+        "critResist"
+      ]
     }
   },
   "boardConfig": {
