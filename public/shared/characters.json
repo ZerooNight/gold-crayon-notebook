@@ -1248,5 +1248,19 @@
     "race": "幽靈",
     "zh_tw": "斯皮奇(女僕)",
     "zh_cn": "斯皮奇(女僕)"
+  },
+  "リオン": {
+    "name": "リオン",
+    "en": "Lion",
+    "image": "lion",
+    "ja": "リオン",
+    "personality": "憂鬱",
+    "stars": 3,
+    "attackType": "物理",
+    "deployRow": "中排",
+    "role": "輸出",
+    "race": "獸人",
+    "zh_tw": "リオン",
+    "zh_cn": "リオン"
   }
 }
