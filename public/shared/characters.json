@@ -1262,5 +1262,19 @@
     "race": "獸人",
     "zh_tw": "里昂",
     "zh_cn": "里昂"
+  },
+  "オパール": {
+    "name": "オパール",
+    "en": "Opal",
+    "image": "opal",
+    "ja": "オパール",
+    "personality": "天真",
+    "stars": 3,
+    "attackType": "物理",
+    "deployRow": "中排",
+    "role": "輸出",
+    "race": "龍族",
+    "zh_tw": "オパール",
+    "zh_cn": "オパール"
   }
 }
