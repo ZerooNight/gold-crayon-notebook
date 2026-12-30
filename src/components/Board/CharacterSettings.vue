@@ -56,12 +56,19 @@
             <!-- 右側圖標 -->
             <div class="character-icons-right">
               <img 
+                v-if="deployRowIcon(char.deployRow)"
                 :src="getAssetUrl(deployRowIcon(char.deployRow))" 
                 :alt="char.deployRow"
                 :title="char.deployRow" 
                 class="char-icon"
                 loading="lazy"
               />
+              <span
+                v-else-if="char.deployRow === '全排'"
+                class="char-icon char-icon-text"
+                :title="char.deployRow"
+                :aria-label="char.deployRow"
+              >全</span>
             </div>
           </div>
           <div class="card-name">{{ getLocalizedName(char) }}</div>
@@ -358,6 +365,18 @@ function deployRowIcon(deployRow: string) {
   background: rgba(0, 0, 0, 0.75);
   border-radius: 50%;
   padding: 2px;
+}
+
+.character-icons-right .char-icon-text {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 10px;
+  font-weight: 700;
+  line-height: 1;
+  color: #ffffff;
+  padding: 0;
+  border: 1px solid rgba(255, 255, 255, 0.6);
 }
 
 .settings-actions {

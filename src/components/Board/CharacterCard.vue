@@ -66,6 +66,12 @@
         loading="lazy"
         decoding="async"
       />
+      <span
+        v-else-if="character.deployRow === '全排'"
+        class="char-icon char-icon-text"
+        :title="character.deployRow"
+        :aria-label="character.deployRow"
+      >全</span>
     </div>
   </div>
 </template>
@@ -345,6 +351,18 @@ function handleImageError(event: Event) {
   background: rgba(0, 0, 0, 0.75);
   border-radius: 50%;
   padding: 2px;
+}
+
+.character-icons-right .char-icon-text {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 10px;
+  font-weight: 700;
+  line-height: 1;
+  color: #ffffff;
+  padding: 0;
+  border: 1px solid rgba(255, 255, 255, 0.6);
 }
 
 /* 手機端優化 */
