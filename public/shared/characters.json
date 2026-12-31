@@ -1288,5 +1288,19 @@
     "zh_tw": "歐泊",
     "zh_cn": "欧泊",
     "ko": "오팔"
+  },
+  "ラン": {
+    "name": "ラン",
+    "en": "Ran",
+    "image": "ran",
+    "ja": "ラン",
+    "personality": "天真",
+    "stars": 3,
+    "attackType": "魔法",
+    "deployRow": "後排",
+    "role": "輸出",
+    "race": "獸人",
+    "zh_tw": "ラン",
+    "zh_cn": "ラン"
   }
 }

@@ -1461,6 +1461,23 @@
         "hp",
         "defense"
       ]
+    },
+    "ラン": {
+      "layer1": [
+        "defense",
+        "attack"
+      ],
+      "layer2": [
+        "attack",
+        "hp",
+        "defense"
+      ],
+      "layer3": [
+        "attack",
+        "crit",
+        "hp",
+        "critResist"
+      ]
     }
   },
   "boardConfig": {
